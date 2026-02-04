@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Schwangerschafts-Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Startseite</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_info">Infos</string>
+    <string name="nav_more">Mehr</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_message">Willkommen!</string>
+    <string name="pregnancy_week">Schwangerschaftswoche</string>
+    <string name="ssw">SSW</string>
+    <string name="days_remaining">Noch %d Tage</string>
+    <string name="due_date">Errechneter Geburtstermin</string>
+    <string name="trimester">Trimester %d</string>
+    <string name="first_trimester">1. Trimester</string>
+    <string name="second_trimester">2. Trimester</string>
+    <string name="third_trimester">3. Trimester</string>
+    <string name="baby_size">Babygröße</string>
+    <string name="baby_weight">Babygewicht</string>
+    <string name="pregnancy_progress">Schwangerschaftsfortschritt</string>
+    <string name="current_week_info">Aktuelle Wocheninfo</string>
+    <string name="quick_actions">Schnellzugriff</string>
+
+    <!-- Baby Development -->
+    <string name="baby_development">Babyentwicklung</string>
+    <string name="week_by_week">Woche für Woche</string>
+    <string name="development_details">Entwicklungsdetails</string>
+    <string name="size_comparison">Größenvergleich</string>
+    <string name="what_happens">Was passiert diese Woche</string>
+    <string name="mother_changes">Veränderungen bei der Mutter</string>
+    <string name="tips">Tipps</string>
+    <string name="week">Woche</string>
+
+    <!-- Symptom Tracker -->
+    <string name="symptom_tracker">Symptom-Tracker</string>
+    <string name="add_symptom">Symptom hinzufügen</string>
+    <string name="symptom_history">Symptomverlauf</string>
+    <string name="no_symptoms">Keine Symptome erfasst</string>
+    <string name="symptom_nausea">Übelkeit</string>
+    <string name="symptom_fatigue">Müdigkeit</string>
+    <string name="symptom_headache">Kopfschmerzen</string>
+    <string name="symptom_backpain">Rückenschmerzen</string>
+    <string name="symptom_heartburn">Sodbrennen</string>
+    <string name="symptom_swelling">Schwellungen</string>
+    <string name="symptom_mood_swings">Stimmungsschwankungen</string>
+    <string name="symptom_insomnia">Schlaflosigkeit</string>
+    <string name="symptom_cramps">Krämpfe</string>
+    <string name="symptom_dizziness">Schwindel</string>
+    <string name="symptom_constipation">Verstopfung</string>
+    <string name="symptom_breast_tenderness">Brustempfindlichkeit</string>
+    <string name="symptom_frequent_urination">Häufiges Wasserlassen</string>
+    <string name="symptom_food_cravings">Heißhunger</string>
+    <string name="symptom_bloating">Blähungen</string>
+    <string name="intensity">Intensität</string>
+    <string name="mild">Leicht</string>
+    <string name="moderate">Mittel</string>
+    <string name="severe">Stark</string>
+    <string name="notes">Notizen</string>
+
+    <!-- Weight Tracker -->
+    <string name="weight_tracker">Gewichtstracker</string>
+    <string name="add_weight">Gewicht eintragen</string>
+    <string name="current_weight">Aktuelles Gewicht</string>
+    <string name="start_weight">Ausgangsgewicht</string>
+    <string name="weight_gain">Gewichtszunahme</string>
+    <string name="recommended_gain">Empfohlene Zunahme</string>
+    <string name="weight_history">Gewichtsverlauf</string>
+    <string name="kg">kg</string>
+    <string name="weight_chart">Gewichtsdiagramm</string>
+
+    <!-- Appointments -->
+    <string name="appointments">Termine</string>
+    <string name="add_appointment">Termin hinzufügen</string>
+    <string name="upcoming_appointments">Kommende Termine</string>
+    <string name="past_appointments">Vergangene Termine</string>
+    <string name="doctor_name">Arztname</string>
+    <string name="appointment_type">Terminart</string>
+    <string name="appointment_date">Datum</string>
+    <string name="appointment_time">Uhrzeit</string>
+    <string name="appointment_location">Ort</string>
+    <string name="appointment_notes">Anmerkungen</string>
+    <string name="type_checkup">Vorsorgeuntersuchung</string>
+    <string name="type_ultrasound">Ultraschall</string>
+    <string name="type_blood_test">Blutuntersuchung</string>
+    <string name="type_glucose_test">Glukosetest</string>
+    <string name="type_midwife">Hebamme</string>
+    <string name="type_birth_prep">Geburtsvorbereitungskurs</string>
+    <string name="type_other">Sonstiges</string>
+    <string name="reminder">Erinnerung</string>
+    <string name="no_appointments">Keine Termine</string>
+
+    <!-- Kick Counter -->
+    <string name="kick_counter">Kindsbewegungen</string>
+    <string name="start_counting">Zählung starten</string>
+    <string name="stop_counting">Zählung beenden</string>
+    <string name="kick_count">Anzahl Tritte</string>
+    <string name="kicks_today">Tritte heute</string>
+    <string name="tap_for_kick">Tippen bei Bewegung</string>
+    <string name="session_duration">Sitzungsdauer</string>
+    <string name="kick_history">Bewegungsverlauf</string>
+    <string name="kicks">Tritte</string>
+    <string name="minutes">Minuten</string>
+    <string name="goal_reached">Ziel erreicht!</string>
+    <string name="kick_goal_info">10 Tritte in unter 2 Stunden sind normal</string>
+
+    <!-- Contraction Timer -->
+    <string name="contraction_timer">Wehentimer</string>
+    <string name="start_contraction">Wehe beginnt</string>
+    <string name="stop_contraction">Wehe endet</string>
+    <string name="contraction_duration">Dauer</string>
+    <string name="contraction_interval">Abstand</string>
+    <string name="contraction_history">Wehenverlauf</string>
+    <string name="avg_duration">Ø Dauer</string>
+    <string name="avg_interval">Ø Abstand</string>
+    <string name="seconds">Sekunden</string>
+    <string name="hospital_hint">Bei regelmäßigen Wehen alle 5 Minuten, die 1 Minute dauern, über 1 Stunde: Fahren Sie ins Krankenhaus!</string>
+    <string name="contractions_count">Anzahl Wehen</string>
+    <string name="reset_timer">Timer zurücksetzen</string>
+
+    <!-- Checklist -->
+    <string name="checklists">Checklisten</string>
+    <string name="hospital_bag">Kliniktasche</string>
+    <string name="baby_essentials">Baby-Erstausstattung</string>
+    <string name="nursery">Kinderzimmer</string>
+    <string name="documents">Dokumente</string>
+    <string name="items_completed">%d von %d erledigt</string>
+    <string name="add_item">Element hinzufügen</string>
+    <string name="all_done">Alles erledigt!</string>
+
+    <!-- Diary -->
+    <string name="diary">Tagebuch</string>
+    <string name="add_entry">Eintrag hinzufügen</string>
+    <string name="diary_title">Titel</string>
+    <string name="diary_content">Inhalt</string>
+    <string name="diary_mood">Stimmung</string>
+    <string name="mood_happy">Glücklich</string>
+    <string name="mood_excited">Aufgeregt</string>
+    <string name="mood_calm">Ruhig</string>
+    <string name="mood_tired">Müde</string>
+    <string name="mood_anxious">Ängstlich</string>
+    <string name="mood_sad">Traurig</string>
+    <string name="mood_emotional">Emotional</string>
+    <string name="no_entries">Noch keine Einträge</string>
+    <string name="photo">Foto</string>
+    <string name="add_photo">Foto hinzufügen</string>
+
+    <!-- Settings -->
+    <string name="settings">Einstellungen</string>
+    <string name="due_date_setting">Errechneter Geburtstermin</string>
+    <string name="set_due_date">Geburtstermin festlegen</string>
+    <string name="change_due_date">Geburtstermin ändern</string>
+    <string name="notifications_setting">Benachrichtigungen</string>
+    <string name="daily_tips">Tägliche Tipps</string>
+    <string name="appointment_reminders">Terminerinnerungen</string>
+    <string name="weekly_update">Wöchentliches Update</string>
+    <string name="about">Über die App</string>
+    <string name="version">Version</string>
+    <string name="privacy_policy">Datenschutzrichtlinie</string>
+    <string name="data_export">Daten exportieren</string>
+    <string name="reset_data">Daten zurücksetzen</string>
+    <string name="baby_name">Babyname (optional)</string>
+    <string name="mothers_name">Name der Mutter</string>
+
+    <!-- Blood Pressure -->
+    <string name="blood_pressure">Blutdruck</string>
+    <string name="add_blood_pressure">Blutdruck eintragen</string>
+    <string name="systolic">Systolisch</string>
+    <string name="diastolic">Diastolisch</string>
+    <string name="pulse">Puls</string>
+    <string name="bp_history">Blutdruckverlauf</string>
+    <string name="bp_normal">Normal</string>
+    <string name="bp_elevated">Erhöht</string>
+    <string name="bp_high">Hoch – Bitte Arzt aufsuchen</string>
+
+    <!-- Common -->
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="delete">Löschen</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="confirm">Bestätigen</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="ok">OK</string>
+    <string name="date">Datum</string>
+    <string name="time">Uhrzeit</string>
+    <string name="today">Heute</string>
+    <string name="yesterday">Gestern</string>
+    <string name="this_week">Diese Woche</string>
+    <string name="select_date">Datum auswählen</string>
+    <string name="select_time">Uhrzeit auswählen</string>
+    <string name="no_data">Keine Daten vorhanden</string>
+    <string name="loading">Laden…</string>
+    <string name="error">Fehler</string>
+    <string name="success">Erfolg</string>
+    <string name="delete_confirm">Möchten Sie diesen Eintrag wirklich löschen?</string>
+    <string name="setup_welcome">Willkommen bei Ihrem\nSchwangerschafts-Tracker!</string>
+    <string name="setup_subtitle">Bitte geben Sie Ihren errechneten Geburtstermin ein, um zu beginnen.</string>
+</resources>

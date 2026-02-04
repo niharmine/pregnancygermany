@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SchwangerschaftsTracker" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFE91E63</item>
+        <item name="android:navigationBarColor">#FFFFFFFF</item>
+    </style>
+</resources>
